@@ -29,7 +29,7 @@ export const createField = async (req, res) => {
 
 }
 
-
+//listar
 export const getFields = async (req, res) => {
 
     try {
@@ -67,3 +67,4 @@ export const getFields = async (req, res) => {
     }
 
 }
+
